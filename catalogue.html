@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ओम ग्लास & स्लाईडिंग विंडोज - उत्पादन कॅटलॉग. आमची सर्व उत्पादने, ॲल्युमिनियम सेक्शन्स आणि दरांची माहिती पीडीएफ स्वरूपात पहा आणि डाऊनलोड करा.">
+    <title>उत्पादन कॅटलॉग | ओम ग्लास & स्लाईडिंग विंडोज, नान्नज</title>
+    
+    <!-- Tab Favicon Configuration using Shop Logo -->
+    <link rel="shortcut icon" href="Public/Shop-logo/logo.png" type="image/x-icon">
+    <link rel="icon" href="Public/Shop-logo/logo.png" type="image/png">
+    
+    <!-- Google Fonts for Devanagari & English -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Yatra+One&family=Gotu&family=Rozha+One&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS Link -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- FontAwesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        .catalogue-container {
+            padding: 130px 0 60px 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .pdf-viewer-frame {
+            width: 100%;
+            max-width: 900px;
+            height: 700px;
+            border: 4px solid var(--secondary-blue-light);
+            border-radius: 12px;
+            box-shadow: var(--glass-shadow);
+            background: var(--glass-bg);
+            margin-bottom: 30px;
+        }
+        
+        .mobile-pdf-fallback {
+            display: none;
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+            padding: 30px;
+            border-radius: 16px;
+            border: 2px dashed var(--glass-border-gold);
+            background: var(--glass-bg);
+            margin-bottom: 30px;
+            backdrop-filter: var(--glass-blur);
+        }
+        
+        .fallback-cover-img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid var(--glass-border);
+        }
+        
+        @media (max-width: 768px) {
+            .pdf-viewer-frame {
+                display: none;
+            }
+            .mobile-pdf-fallback {
+                display: block;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- ==========================================================================
+       Header & Navigation
+       ========================================================================== -->
+    <header class="scrolled">
+        <div class="container header-container" style="height: 70px;">
+            <a href="index.html" class="logo-section">
+                <img src="Public/Shop-logo/logo.png" alt="ओम ग्लास लोगो" class="logo-img" style="height: 50px; width: 50px;">
+                <div class="brand-text">
+                    <span class="brand-title">ॐ ओम ग्लास वर्क</span>
+                    <span class="brand-subtitle">& स्लाईडिंग विंडोज</span>
+                </div>
+            </a>
+            <div class="header-actions">
+                <a href="tel:8888949447" class="header-action-btn call" aria-label="Direct Call">
+                    <i class="fa-solid fa-phone"></i>
+                </a>
+                <a href="https://wa.me/918888949447" target="_blank" class="header-action-btn whatsapp" aria-label="WhatsApp Chat">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a href="index.html" class="btn btn-gold">
+                    <i class="fa-solid fa-arrow-left"></i> मुख्यपृष्ठावर जा
+                </a>
+            </div>
+        </div>
+    </header>
+
+    
+
+    <!-- ==========================================================================
+       Main Catalogue View
+       ========================================================================== -->
+    <main class="container catalogue-container">
+        <div class="section-header scroll-animate fade-in animated">
+            <h2 class="traditional-heading">उत्पादन कॅटलॉग</h2>
+            <p>खालील डिजिटल कॅटलॉगमध्ये आमची सर्व उत्पादने आणि ॲल्युमिनियम सेक्शन्सची सविस्तर माहिती उपलब्ध आहे:</p>
+        </div>
+
+        <!-- Embedded PDF Viewer for Desktop -->
+        <iframe class="pdf-viewer-frame scroll-animate scale-up animated" src="Public/Product-catalogue/Product-catalogue.pdf" frameborder="0"></iframe>
+
+        <!-- Fallback view for Mobile -->
+        <div class="mobile-pdf-fallback scroll-animate scale-up animated">
+            <img src="Public/Product-catalogue/Aluminium-Catalogue.jpg" alt="कॅटलॉग कव्हर" class="fallback-cover-img" onerror="this.src='Public/Shop-visiting-card/VisitingCard.jpeg'">
+            <h4 style="color: var(--accent-gold); margin-bottom: 15px; font-family: var(--font-marathi-body);">कॅटलॉग पीडीएफ फाईल डाऊनलोड करा:</h4>
+        </div>
+
+        <!-- Download & Actions buttons -->
+        <div class="scroll-animate fade-in animated" style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center;">
+            <a href="Public/Product-catalogue/Product-catalogue.pdf" download="Om_Glass_Product_Catalogue.pdf" class="btn btn-primary">
+                <i class="fa-solid fa-file-pdf"></i> कॅटलॉग डाऊनलोड करा
+            </a>
+            <a href="index.html#contact" class="btn btn-glass">
+                <i class="fa-solid fa-paper-plane"></i> ऑर्डरसाठी चौकशी करा
+            </a>
+        </div>
+    </main>
+
+    
+
+    <!-- ==========================================================================
+       Footer
+       ========================================================================== -->
+    <footer>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 ओम ग्लास & स्लाईडिंग विंडोज. सर्व हक्क सुरक्षित.</p>
+            <p class="developer-credits">
+                डिझाईन आणि विकसित - <span class="dev-badge"><i class="fa-solid fa-heart beat-heart"></i> मामा भाचे</span>
+            </p>
+        </div>
+    </footer>
+    <script src="app.js" defer></script>
+</body>
+</html>
